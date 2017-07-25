@@ -32,7 +32,7 @@ A equipe FGA mantém um [mapa de atualizações](atualizacoes) do Portal da FGA 
 
 [Gerando os pacotes para o Portal](gerando-pacotes)
 
-[Boas Práticas na Postagem de Notícias](boas-praticas-para-as-notícias)
+[Boas Práticas na Postagem de Notícias](Boas-Práticas-para-as-Notícias)
 
 # Scripts do Portal
 
