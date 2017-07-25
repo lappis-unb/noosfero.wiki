@@ -18,7 +18,7 @@ A equipe FGA mantém um [mapa de atualizações](atualizacoes) do Portal da FGA 
 
 # Guia do Desenvolvedor
 
-[Iniciando no Portal da FGA](guia-inicio)
+[Iniciando no Portal da FGA](guia-início)
 
 [Enviando um Merge Request](enviando-mr)
 
