@@ -8,7 +8,7 @@ Sejam bem-vindos, novos integrantes do LAPPIS. Nesse guia, estarão algumas dire
       -  [Lista lappis](https://groups.google.com/forum/#!contactowner/lappis-unb)
       - [Lista portal-fga](https://groups.google.com/forum/#!contactowner/portal-fga-unb)
 * [ ]  Solicitar acesso aos repositórios do [Noosfero](https://gitlab.com/unb-gama/noosfero) e do [Aplicativo](https://gitlab.com/unb-gama/fgapp)
-* [ ]  Instalar [ambiente de desenvolvimento](/ambiente-com-tema)
+* [ ]  Instalar [ambiente de desenvolvimento](https://github.com/lappis-unb/noosfero/wiki/Ambiente-com-Tema)
 
 # Modo de Trabalho
 
@@ -18,7 +18,7 @@ No laboratório, é utilizada a metodologia ágil que preza por alguns eventos e
 
 *  **Programação em Pares** : Para melhor circular o conhecimento, a equipe trabalha em _issues_ em pares, porém utilizando apenas um computador. Isso significa que as duas pessoas estarão sempre observando e pensando em resolver o problema juntas, discutindo no processo. Porém, apenas uma estará "pilotando" (está usando) o computador durante um tempo. Após esse tempo, a pessoa que estava assistindo passa a pilotar e assim em diante. Um bom tempo de pilotagem é 15 minutos.
 
-* **Standup** : Reunião semanal que ocorre às 13h30 das segundas. Nessa reunião, todos falam acerca do que foi feito na última semana em termos de _issues_ e resoluções de problemas.  É o momento semanal onde toda equipe pode estar junta para discutir de forma mais genérica todos os problemas e resoluções encontradas por cada um no período de uma semana. Devido sua importância, é aconselhado evitar ,AO MÁXIMO, faltar a esse encontro.
+* **Standup** : Reunião semanal que ocorre às 13h30 das segundas. Nessa reunião, todos falam acerca do que foi feito na última semana em termos de _issues_ e resoluções de problemas.  É o momento semanal onde toda equipe pode estar junta para discutir de forma mais genérica todos os problemas e resoluções encontradas por cada um no período de uma semana. Devido sua importância, é aconselhado evitar, AO MÁXIMO, faltar a esse encontro.
 
 * **Planning**: Reunião que ocorre à cada fim de _sprint_, ou seja, duas semanas. Nessa reunião, é discutido o que foi feito na última _sprint_ e o que foi deixado como pendência. Além disso, é planejado o trabalho para próxima _sprint_, bem como os responsáveis pelo mesmo.
 
@@ -29,5 +29,5 @@ Conhecendo a metodologia de trabalho, é hora de conhecer o fluxo comum de traba
 
 1.  São definidas _issues_ para a dupla trabalhar durante uma _sprint_. É interessante notar que a _issue_ deve ter sido criada neste repositório para a equipe ter um maior controle.
 2. Após resolver a _issue_ com códigos e testes (funcionalidade pronta é funcionalidade testada!), a issue deve ser fechada no repositório.
-3. Um _merge request_ deve ser criado. Para saber como criar um _merge request_, siga este [tutorial](https://gitlab.com/unb-gama/noosfero/wikis/enviando-mr).
+3. Um _merge request_ deve ser criado. Para saber como criar um _merge request_, siga este [tutorial](https://github.com/lappis-unb/noosfero/wiki/Enviando-MR).
 4. Repita para outras issues! :)
