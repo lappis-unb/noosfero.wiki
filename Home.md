@@ -28,34 +28,29 @@ A equipe FGA mantém um [mapa de atualizações](Atualizações) do Portal da FG
 
 [Subindo Portal em Produção](ambiente-producao)
 
-[Protótipo do novo tema para o Portal da FGA (2016)](prototipo-portal-2016)
+[Protótipo do novo tema para o Portal da FGA (2016)](https://github.com/lappis-unb/noosfero/wiki/Prot%C3%B3tipo-Portal-2016)
 
-[Gerando os pacotes para o Portal](gerando-pacotes)
+[Gerando os pacotes para o Portal](https://github.com/lappis-unb/noosfero/wiki/Gerando-Pacotes)
 
-[Boas Práticas na Postagem de Notícias](Boas-Práticas-para-as-Notícias)
+[Boas Práticas na Postagem de Notícias](https://github.com/lappis-unb/noosfero/wiki/Boas-Pr%C3%A1ticas-para-as-Not%C3%ADcias)
 
 # Scripts do Portal
 
-[Scripts do Portal](scripts)
+[Scripts do Portal](https://github.com/lappis-unb/noosfero/wiki/Scripts)
 
 # Links Úteis do Portal
 
-* Tutorial de como submter TCC: http://fga.unb.br/tcc/tutoriais/tutorial-para-envio-de-tcc
+* Tutorial de como submeter TCC: http://fga.unb.br/tcc/tutoriais/tutorial-para-envio-de-tcc
 
 # Membros Portal-FGA
 
 | **Membros** |
 | ------------ |
-| Artur Bersan |
-| Daniel Henrique |
-| Dylan Guedes |
-| Fábio Teixeira |
-| Joênio Costa |
-| Luan Guimarães |
-| Lucas Mattioli |
-| Matheus Miranda |
-| Pedro de Lyra |
-| Tallys Martins |
-| Victor Henrique |
-| Victor Navarro |
-| Vítor Barbosa |
+| Arthur Assis |
+| Arthur Diniz |
+| Guilherme Lacerda |
+| André de Sousa |
+| Victor Henrique (coach) |
+| Matheus Richard |
+| Lucas Martins |
+| Kairon |
