@@ -9,7 +9,7 @@ Esta é a página para organização das atividades Noosfero exercidas pela equi
 
 # Política de atualização do pacote Noosfero no Portal da FGA
 
-A equipe FGA mantém um [mapa de atualizações](atualizacoes) do Portal da FGA para planejamento das atualizações a serem feitas, guardando registros sobre:
+A equipe FGA mantém um [mapa de atualizações](Atualizações) do Portal da FGA para planejamento das atualizações a serem feitas, guardando registros sobre:
  - Data da atualização feita
  - Bugs e correções que se espera corrigir e devem ser verificadas.
  - Versão do pacote colocada em produção
