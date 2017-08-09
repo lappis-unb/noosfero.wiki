@@ -16,8 +16,7 @@ $ cd noosfero
 _Dependências em distribuições .deb_
 
 ```bash
-$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql memcached postfix imagemagick xvfb tango-icon-theme*
-libpq-dev libmagickwand-dev nodejs
+$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
 ```
 
 _Dependências em distribuições .rpm_
