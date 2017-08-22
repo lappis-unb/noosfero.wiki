@@ -123,4 +123,4 @@
 
 # Sprints
 
-* [Sprint 1 - 10/07~21/07](/p02-sprint-1)
+* [Sprint 1 - 14/08~25/08](/p02-sprint-1)
