@@ -2,7 +2,7 @@
 **1. Instale o RVM**
 ```
 $ ​gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3​
-$ ​\curl -sSL https://get.rvm.io | bash -s stable
+$ ​\curl -sSL https://get.rvm.io | bash -s stable --ruby
 ```
 
 **​2. Clone o repositório oficial​**
@@ -15,8 +15,7 @@ $ cd noosfero
 
 >**3.1 Dependências em distribuições .deb**
 ```
-$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql 
-memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
+$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql postgresql-server-dev-9.6 memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
 ```
 
 >**3.2 Dependências em distribuições .rpm**
@@ -48,7 +47,7 @@ $ ./script/sample-data
 $ git clone https://github.com/lappis-unb/themes ~/.
 $ cd noosfero
 $ cd public/design/themes
-$ ln -s ../../../../themes/unb-gama .
+$ ln -s ~/themes/unb-gama .
 ```
 
 **​8. Inicie o servidor** <br>
