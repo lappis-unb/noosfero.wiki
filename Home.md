@@ -8,7 +8,7 @@
 
 [4. Scripts do Portal](#4-scripts-do-portal)
 
-[5. Links Úteis do Portal](#5-links-úteis-do-portal)
+[5. Links úteis do Portal](#5-links-úteis-do-portal)
 
 [6. Membros Portal da FGA](#6-membros-portal-da-fga)
 
@@ -55,7 +55,7 @@ Esta é a página para organização das atividades Noosfero exercidas pela equi
 
 * [Scripts do Portal](https://github.com/lappis-unb/noosfero/wiki/Scripts)
 
-# 5. Links Úteis do Portal
+# 5. Links úteis do Portal
 
 * [Tutorial de como submeter TCC]( http://fga.unb.br/tcc/tutoriais/tutorial-para-envio-de-tcc)
 
