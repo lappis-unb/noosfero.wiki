@@ -13,14 +13,14 @@ $ cd noosfero
 
 **3. Instale as dependências**
 
- >**3.1 Dependências em distribuições .deb**
-
->```
-$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
+>**3.1 Dependências em distribuições .deb**
+```
+$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql 
+memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
 ```
 
 >**3.2 Dependências em distribuições .rpm**
->```
+```
 $ sudo dnf install libicu-devel cmake postgresql-devel postgresql-server ImageMagick-devel
 libxml2-devel libxslt-devel file-devel tango-icon-theme
 ```
@@ -28,7 +28,7 @@ libxml2-devel libxslt-devel file-devel tango-icon-theme
 **4. Configure o initdb do postgres**
 
 >**4.1 Configuração no fedora 25**
->```
+```
 $ sudo postgresql-setup initdb
 $ sudo systemctl enable postgresql
 $ sudo systemctl start postgresql
