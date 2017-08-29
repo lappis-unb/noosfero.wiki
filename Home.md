@@ -16,7 +16,7 @@
 
 # 1. Planejamento e Gestão
 
-Esta é a página para organização das atividades Noosfero exercidas pela equipe do Portal  da FGA. O planejamento das atividades são feitos com uma perspectiva para um período **semestral**, com definição de metas estratégicas visando os  interesses da universidade bem como o crescimento colaborativo da plataforma Noosfero.
+<p align="justify"> &emsp;&emsp;Esta é a página para organização das atividades Noosfero exercidas pela equipe do Portal  da FGA. O planejamento das atividades são feitos com uma perspectiva para um período **semestral**, com definição de metas estratégicas visando os  interesses da universidade bem como o crescimento colaborativo da plataforma Noosfero.</p>
 
 * [Backlog](backlog)
 * [Planejamento 02-2017](planejamento-02-2017)
