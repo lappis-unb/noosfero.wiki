@@ -1,1 +1,0 @@
-![Proposta de layout site FGA](/uploads/04b0866313fafdf01060429a598d397a/Proposta-de-layout-site-FGA.png)
