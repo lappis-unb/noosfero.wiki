@@ -27,6 +27,7 @@ Esta é a página para organização das atividades Noosfero exercidas pela equi
 # 2. Política de atualização do pacote Noosfero no Portal da FGA
 
 <p align="justify"> &emsp;&emsp; A equipe FGA mantém um [mapa de atualizações](Atualizações) do Portal da FGA para planejamento das atualizações a serem feitas, guardando registros sobre:</p>
+
  * Data da atualização feita
  * Bugs e correções que se espera corrigir e devem ser verificadas.
  * Versão do pacote colocada em produção
@@ -63,11 +64,10 @@ Esta é a página para organização das atividades Noosfero exercidas pela equi
 
 | **Membros** |
 | ------------ |
-| Arthur Assis |
-| Arthur Diniz |
-| Guilherme Lacerda |
 | André de Sousa |
-| Victor Henrique (coach) |
-| Matheus Richard |
+| Arthur Assis |
+| Guilherme Lacerda |
 | Lucas Martins |
+| Matheus Richard |
+| Victor Henrique (COACH) |
 | Vitor Falcão |
