@@ -1,73 +1,67 @@
-# Instalação do ambiente do Portal FGA
-**Instale o RVM**
-```bash
+# Instalação do ambiente com Tema
+**1. Instale o RVM**
+```
 $ ​gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3​
 $ ​\curl -sSL https://get.rvm.io | bash -s stable
 ```
 
-**​Clone o repositório oficial​**
+**​2. Clone o repositório oficial​**
 ```
-$ git clone https://gitlab.com/noosfero/noosfero.git
+$ git clone https://github.com/lappis-unb/noosfero.git
 $ cd noosfero
 ```
 
-**Instale as dependências**
+**3. Instale as dependências**
 
-_Dependências em distribuições .deb_
+ >**3.1 Dependências em distribuições .deb**
 
-```bash
+>```
 $ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
 ```
 
-_Dependências em distribuições .rpm_
-```bash
+>**3.2 Dependências em distribuições .rpm**
+>```
 $ sudo dnf install libicu-devel cmake postgresql-devel postgresql-server ImageMagick-devel
 libxml2-devel libxslt-devel file-devel tango-icon-theme
 ```
 
-**Configure o initdb do postgres**
+**4. Configure o initdb do postgres**
 
-_Configuração no fedora 25_
-```bash
+>**4.1 Configuração no fedora 25**
+>```
 $ sudo postgresql-setup initdb
 $ sudo systemctl enable postgresql
 $ sudo systemctl start postgresql
 ```
 
-**​Instale as gems do projeto**
-```bash
-$ bundle
-```
+**5. ​Instale as gems do projeto** <br>
+`$ bundle`
 
-**​Execute os scripts do Noosfero:​**
-```bash
+**6. ​Execute os scripts do Noosfero:​**
+```
 $ ./script/quick-start
 $ ./script/sample-data
 ```
 
-**Clone o tema do portal e faça um link-simbólico na pasta de temas do noosfero**
-```bash
-$ git clone https://gitlab.com/unb-gama/themes.git ~/.
+**7. Clone o tema do portal e faça um link-simbólico na pasta de temas do noosfero**
+```
+$ git clone https://github.com/lappis-unb/themes ~/.
 $ cd noosfero
 $ cd public/design/themes
 $ ln -s ../../../../themes/unb-gama .
 ```
 
-**​Inicie o servidor**
-```bash
-$ rails server
-```
-ou
-```bash
-$ ./script/development
-```
+**​8. Inicie o servidor** <br>
+`$ rails server` <br>
+ou <br>
+`$ ./script/development`
 
 # Troubleshoot
 **O tema do meu servidor ficou completamente desfigurado**
 
 Nesse caso provavelmente o servidor está utilizando um tema não mantido - nesse caso, uma solução é mudar o tema pelo console. Passos para correção:
 
-```bash
+```
 $ cd noosfero
 $ rails console
 irb> env = Environment.default
