@@ -8,7 +8,7 @@
 
 [4. Scripts do Portal](#4-scripts-do-portal)
 
-[5. Links Úteis do Portal](#5-links-úteis-do-portal)
+[5. Links úteis do Portal](#5-links-úteis-do-portal)
 
 [6. Membros Portal da FGA](#6-membros-portal-da-fga)
 
@@ -27,6 +27,7 @@
 # 2. Política de atualização do pacote Noosfero no Portal da FGA
 
 <p align="justify"> &emsp;&emsp; A equipe FGA mantém um [mapa de atualizações](Atualizações) do Portal da FGA para planejamento das atualizações a serem feitas, guardando registros sobre:</p>
+
  * Data da atualização feita
  * Bugs e correções que se espera corrigir e devem ser verificadas.
  * Versão do pacote colocada em produção
@@ -55,7 +56,7 @@
 
 * [Scripts do Portal](https://github.com/lappis-unb/noosfero/wiki/Scripts)
 
-# 5. Links Úteis do Portal
+# 5. Links úteis do Portal
 
 * [Tutorial de como submeter TCC]( http://fga.unb.br/tcc/tutoriais/tutorial-para-envio-de-tcc)
 
@@ -63,11 +64,10 @@
 
 | **Membros** |
 | ------------ |
-| Arthur Assis |
-| Arthur Diniz |
-| Guilherme Lacerda |
 | André de Sousa |
-| Victor Henrique (coach) |
-| Matheus Richard |
+| Arthur Assis |
+| Guilherme Lacerda |
 | Lucas Martins |
+| Matheus Richard |
+| Victor Henrique (COACH) |
 | Vitor Falcão |
