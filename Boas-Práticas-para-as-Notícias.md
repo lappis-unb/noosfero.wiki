@@ -9,4 +9,4 @@
  - Vagas/Oportunidades: unb-gama/oportunidades
  - Imagens de banners do carrossel: unb-gama/banners
 
-E assim por diante....
+<p align="justify"> &emsp;&emsp; E assim por diante.... </p>

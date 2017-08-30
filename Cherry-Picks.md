@@ -1,15 +1,23 @@
-# Unstable cherry-picks
+# Índice
+
+[1. Unstable cherry-picks](#1-unstable-cherry-picks)
+
+>[1.1 Cherry-picks pendentes](#11-cherry-picks-pendentes)
+
+>[1.2 Cherry-picks realizados](#12-cherry-picks-realizados)
+
+# 1. Unstable cherry-picks
 
 Esta página organiza os commits que ainda não foram integrados no core do Noosfero, mas são necessários para a versão do portal em produção.
 Todos estes commits serão jogados na branch `unstable-1.5`, que por enquanto será empacotada.
 
 Quando todos os commits necessários forem integrados no core, deverão ser jogados na branch `stable-portal-1.5`, que passará a ser empacotada no lugar da `unstable-1.5`.
 
-## Cherry-picks pendentes
+## 1.1 Cherry-picks pendentes
 
 Os commits que ainda não foram jogados na branch `unstable-1.5` devem ter as respectivas issues marcadas com a label `cherry-pick`. Todas estas issues estarão agrupadas no [board](https://gitlab.com/unb-gama/noosfero/board).
 
-## Cherry-picks realizados
+## 1.2 Cherry-picks realizados
 
 Os seguintes commits já foram jogados na branch `unstable-1.5`.
 Assim que integradas no core do Noosfero, deverão ser jogadas na branch `stable-portal-1.5`.
