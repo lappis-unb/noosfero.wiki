@@ -1,8 +1,23 @@
-# Instalação do ambiente com Tema
+  # Instalação do ambiente com Tema
 **1. Instale o RVM**
 ```
-$ ​gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3​
-$ ​\curl -sSL https://get.rvm.io | bash -s stable
+$ ​gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+$ ​\curl -sSL https://get.rvm.io | bash -s stable --ruby
+```
+
+>**1.1 Verifique o Ruby** <br>
+Use o comando `$ ruby -v` para verificar se o Ruby foi instalado, caso não tenha sido utilize o comando `$ gem install 2.4.1`.
+
+>**1.2 Escolha a versão default** <br>
+```
+$ ruby -v
+$ rvm use 2.4.1 --default
+```
+
+>**1.3 Instale o Bundler e o Rails** <br>
+```
+$ gem install bundler
+$ gem install rails
 ```
 
 **​2. Clone o repositório oficial​**
@@ -13,14 +28,13 @@ $ cd noosfero
 
 **3. Instale as dependências**
 
- >**3.1 Dependências em distribuições .deb**
-
->```
-$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
+>**3.1 Dependências em distribuições .deb**
+```
+$ sudo apt-get install make automake gcc g++ ruby-dev libxml2 libxml2-dev libxslt1-dev debhelper po4a postgresql postgresql-server-dev-9.6 memcached postfix imagemagick xvfb tango-icon-theme* libpq-dev libmagickwand-dev nodejs
 ```
 
 >**3.2 Dependências em distribuições .rpm**
->```
+```
 $ sudo dnf install libicu-devel cmake postgresql-devel postgresql-server ImageMagick-devel
 libxml2-devel libxslt-devel file-devel tango-icon-theme
 ```
@@ -28,7 +42,7 @@ libxml2-devel libxslt-devel file-devel tango-icon-theme
 **4. Configure o initdb do postgres**
 
 >**4.1 Configuração no fedora 25**
->```
+```
 $ sudo postgresql-setup initdb
 $ sudo systemctl enable postgresql
 $ sudo systemctl start postgresql
@@ -48,7 +62,7 @@ $ ./script/sample-data
 $ git clone https://github.com/lappis-unb/themes ~/.
 $ cd noosfero
 $ cd public/design/themes
-$ ln -s ../../../../themes/unb-gama .
+$ ln -s ~/themes/unb-gama .
 ```
 
 **​8. Inicie o servidor** <br>
