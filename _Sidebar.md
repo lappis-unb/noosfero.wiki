@@ -21,4 +21,4 @@
 ## Planejamentos Atuais
 - [Planejamento 02 2017](https://github.com/lappis-unb/noosfero/wiki/Planejamento-02-2017)
 
-## [Planejamentos Anteriores](https://github.com/lappis-unb/noosfero/wiki/Planejamento-Anteriores)
+## [Planejamentos Anteriores](https://github.com/lappis-unb/noosfero/wiki/Planejamentos-Anteriores)

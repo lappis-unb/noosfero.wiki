@@ -16,12 +16,11 @@
 
 # 1. Planejamento e Gestão
 
-<p align="justify"> &emsp;&emsp;Esta é a página para organização das atividades Noosfero exercidas pela equipe do Portal  da FGA. O planejamento das atividades são feitos com uma perspectiva para um período **semestral**, com definição de metas estratégicas visando os  interesses da universidade bem como o crescimento colaborativo da plataforma Noosfero.</p>
+<p align="justify"> &emsp;&emsp;Esta é a página para organização das atividades Noosfero exercidas pela equipe do Portal  da FGA. O planejamento das atividades são feitos com uma perspectiva para um período <b>semestral</b>, com definição de metas estratégicas visando os  interesses da universidade bem como o crescimento colaborativo da plataforma Noosfero.</p>
 
 * [Backlog](backlog)
 * [Planejamento 02-2017](planejamento-02-2017)
-* [Planejamento 01-2017](planejamento-01-2017)
-* [Planejamento 02-2016](planejamento-02-2016)
+* [Planejamentos Anteriores](https://github.com/lappis-unb/noosfero/wiki/Planejamento-Anteriores)
 
 
 # 2. Política de atualização do pacote Noosfero no Portal da FGA
