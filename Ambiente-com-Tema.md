@@ -3,10 +3,11 @@
 ```
 $ ​gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
 $ ​\curl -sSL https://get.rvm.io | bash -s stable --ruby
+$ source ~/.rvm/scripts/rvm
 ```
 
 >**1.1 Verifique o Ruby** <br>
-Use o comando `$ ruby -v` para verificar se o Ruby foi instalado, caso não tenha sido utilize o comando `$ gem install 2.4.1`.
+Use o comando `$ ruby -v` para verificar se o Ruby foi instalado, caso não tenha sido utilize o comando `$ rvm install 2.4.1`.
 
 >**1.2 Escolha a versão default** <br>
 ```
