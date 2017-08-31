@@ -1,4 +1,4 @@
-# [Home](https://github.com/lappis-unb/noosfero/wiki)
+  # [Home](https://github.com/lappis-unb/noosfero/wiki)
 
 # Guias e Tutoriais
 
@@ -18,18 +18,7 @@
 
 # Metas e Planejamento
 
+## Planejamentos Atuais
 - [Planejamento 02 2017](https://github.com/lappis-unb/noosfero/wiki/Planejamento-02-2017)
 
-- [02 2016 Metas](https://github.com/lappis-unb/noosfero/wiki/02-2016-Metas)
-
-- [Sprint 1](https://github.com/lappis-unb/noosfero/wiki/Sprint-1)
-
-- [Sprint 1 02 17](https://github.com/lappis-unb/noosfero/wiki/Sprint-1--02-17)
-
-- [Sprint 2](https://github.com/lappis-unb/noosfero/wiki/Sprint-2)
-
-- [Sprint 3](https://github.com/lappis-unb/noosfero/wiki/Sprint-3)
-
-- [Sprint 4](https://github.com/lappis-unb/noosfero/wiki/Sprint-4)
-
-- [Sprint 7](https://github.com/lappis-unb/noosfero/wiki/Sprint-7)
+## [Planejamentos Anteriores](https://github.com/lappis-unb/noosfero/wiki/Planejamento-Anteriores)
