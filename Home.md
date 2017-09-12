@@ -18,9 +18,8 @@
 
 <p align="justify"> &emsp;&emsp;Esta é a página para organização das atividades Noosfero exercidas pela equipe do Portal  da FGA. O planejamento das atividades são feitos com uma perspectiva para um período <b>semestral</b>, com definição de metas estratégicas visando os  interesses da universidade bem como o crescimento colaborativo da plataforma Noosfero.</p>
 
-* [Backlog](backlog)
 * [Planejamento 02-2017](planejamento-02-2017)
-* [Planejamentos Anteriores](https://github.com/lappis-unb/noosfero/wiki/Planejamento-Anteriores)
+* [Planejamentos Anteriores](https://github.com/lappis-unb/noosfero/wiki/Planejamentos-Anteriores)
 
 
 # 2. Política de atualização do pacote Noosfero no Portal da FGA
@@ -37,15 +36,17 @@
 
 * [Iniciando no Portal da FGA](guia-início)
 
-* [Enviando um Merge Request](enviando-mr)
+* [Enviando Pull Request](enviando-pr)
 
 * [Subindo Ambiente do Portal com Tema](ambiente-com-tema)
 
 * [Subindo Ambiente do Portal com Dump](ambiente-com-dump)
 
-* [Subindo Portal em Produção](ambiente-producao)
+<!-- Criar páginas que estão comentadas -->
 
-* [Protótipo do novo tema para o Portal da FGA (2016)](https://github.com/lappis-unb/noosfero/wiki/Prot%C3%B3tipo-Portal-2016)
+<!-- * [Subindo Portal em Produção](ambiente-producao) -->
+
+<!-- * [Protótipo do novo tema para o Portal da FGA (2016)](https://github.com/lappis-unb/noosfero/wiki/Prot%C3%B3tipo-Portal-2016) -->
 
 * [Gerando os pacotes para o Portal](https://github.com/lappis-unb/noosfero/wiki/Gerando-Pacotes)
 

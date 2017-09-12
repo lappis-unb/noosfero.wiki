@@ -29,5 +29,5 @@ Conhecendo a metodologia de trabalho, é hora de conhecer o fluxo comum de traba
 
 1.  São definidas _issues_ para a dupla trabalhar durante uma _sprint_. É interessante notar que a _issue_ deve ter sido criada neste repositório para a equipe ter um maior controle.
 2. Após resolver a _issue_ com códigos e testes (funcionalidade pronta é funcionalidade testada!), a issue deve ser fechada no repositório.
-3. Um _merge request_ deve ser criado. Para saber como criar um _merge request_, siga este [tutorial](https://github.com/lappis-unb/noosfero/wiki/Enviando-MR).
+3. Um _pull request_ deve ser criado. Para saber como criar um _pull request_, siga este [tutorial](https://github.com/lappis-unb/noosfero/wiki/Enviando-PR).
 4. Repita para outras issues!

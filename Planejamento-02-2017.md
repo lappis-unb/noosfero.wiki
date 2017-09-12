@@ -22,4 +22,3 @@
 ## CodeSchool
 ## Hadoop
 # Sprints
-* [Sprint 1 - 14/08~25/08](https://github.com/lappis-unb/noosfero/wiki/p02-sprint-1)
